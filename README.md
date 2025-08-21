@@ -238,4 +238,4 @@ TensorWorks is aware of the following limitations that currently apply when usin
 
 ## Legal
 
-Copyright &copy; 2022-2023, TensorWorks Pty Ltd. Licensed under the MIT License, see the file [LICENSE](./LICENSE) for details.
+Copyright &copy; 2022-2025, TensorWorks Pty Ltd. Licensed under the MIT License, see the file [LICENSE](./LICENSE) for details.
